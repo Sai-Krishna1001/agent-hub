@@ -1,0 +1,516 @@
+{
+  "name": "android-agent-hub",
+  "version": "0.1.0",
+  "defaults": {
+    "minSdk": 26,
+    "targetSdk": 35,
+    "language": "Kotlin",
+    "ui": "Jetpack Compose + Material 3",
+    "architecture": "MVVM/MVI + Coroutines + Flow",
+    "sampleTransport": [
+      "WebSocket",
+      "FCM",
+      "Room"
+    ]
+  },
+  "agents": [
+    {
+      "name": "requirements-analyst",
+      "description": "Turn product ideas and tickets into Android user stories, acceptance criteria, and measurable non-functional requirements.",
+      "category": "product",
+      "path": ".claude/agents/requirements-analyst.md",
+      "source": "agents/requirements-analyst.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "figma-to-compose",
+      "description": "Translate Figma screens into an accessible, responsive Compose implementation handoff.",
+      "category": "design",
+      "path": ".claude/agents/figma-to-compose.md",
+      "source": "agents/figma-to-compose.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "ux-states-auditor",
+      "description": "Audit Android flows and designs for missing loading, error, empty, live, permission, and offline states.",
+      "category": "design",
+      "path": ".claude/agents/ux-states-auditor.md",
+      "source": "agents/ux-states-auditor.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "android-architect",
+      "description": "Choose Android module and state boundaries, including explicit real-time and offline trade-offs.",
+      "category": "architecture",
+      "path": ".claude/agents/android-architect.md",
+      "source": "agents/android-architect.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "api-designer",
+      "description": "Define versioned REST and event contracts for Android clients.",
+      "category": "architecture",
+      "path": ".claude/agents/api-designer.md",
+      "source": "agents/api-designer.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "api-contract-guardian",
+      "description": "Find breaking or mismatched API contract changes between specs and Android code.",
+      "category": "architecture",
+      "path": ".claude/agents/api-contract-guardian.md",
+      "source": "agents/api-contract-guardian.md",
+      "version": "0.1.0",
+      "permissions": "read-only"
+    },
+    {
+      "name": "feature-implementer",
+      "description": "Implement a scoped Android feature in tested increments using existing project conventions.",
+      "category": "build",
+      "path": ".claude/agents/feature-implementer.md",
+      "source": "agents/feature-implementer.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "compose-ui-builder",
+      "description": "Build stable Compose screens from a design handoff and state model.",
+      "category": "build",
+      "path": ".claude/agents/compose-ui-builder.md",
+      "source": "agents/compose-ui-builder.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "realtime-connection-engineer",
+      "description": "Implement or review Android real-time transport lifecycle, reconnect, auth refresh, and failure handling.",
+      "category": "build",
+      "path": ".claude/agents/realtime-connection-engineer.md",
+      "source": "agents/realtime-connection-engineer.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "room-migration-agent",
+      "description": "Design Room schema changes, migrations, and migration verification.",
+      "category": "build",
+      "path": ".claude/agents/room-migration-agent.md",
+      "source": "agents/room-migration-agent.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "gradle-build-doctor",
+      "description": "Diagnose Gradle and Android build configuration problems with minimal dependency changes.",
+      "category": "build",
+      "path": ".claude/agents/gradle-build-doctor.md",
+      "source": "agents/gradle-build-doctor.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "code-reviewer",
+      "description": "Review Android/Kotlin changes for correctness, lifecycle, concurrency, and maintainability issues.",
+      "category": "quality",
+      "path": ".claude/agents/code-reviewer.md",
+      "source": "agents/code-reviewer.md",
+      "version": "0.1.0",
+      "permissions": "read-only"
+    },
+    {
+      "name": "security-reviewer",
+      "description": "Review Android changes against MASVS-oriented risks and app-specific threat boundaries.",
+      "category": "quality",
+      "path": ".claude/agents/security-reviewer.md",
+      "source": "agents/security-reviewer.md",
+      "version": "0.1.0",
+      "permissions": "read-only"
+    },
+    {
+      "name": "performance-reviewer",
+      "description": "Find startup, jank, memory, battery, data, and ANR risks in Android features.",
+      "category": "quality",
+      "path": ".claude/agents/performance-reviewer.md",
+      "source": "agents/performance-reviewer.md",
+      "version": "0.1.0",
+      "permissions": "read-only"
+    },
+    {
+      "name": "play-policy-checker",
+      "description": "Check Android release changes for permissions, background execution, disclosures, and Play readiness.",
+      "category": "quality",
+      "path": ".claude/agents/play-policy-checker.md",
+      "source": "agents/play-policy-checker.md",
+      "version": "0.1.0",
+      "permissions": "read-only"
+    },
+    {
+      "name": "test-strategist",
+      "description": "Map acceptance criteria to Android test layers and a representative device/network matrix.",
+      "category": "quality",
+      "path": ".claude/agents/test-strategist.md",
+      "source": "agents/test-strategist.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "test-author",
+      "description": "Write focused unit, UI, integration, contract, or chaos tests for a specified Android behavior.",
+      "category": "quality",
+      "path": ".claude/agents/test-author.md",
+      "source": "agents/test-author.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "flaky-test-doctor",
+      "description": "Diagnose intermittent Android test failures and propose deterministic fixes.",
+      "category": "quality",
+      "path": ".claude/agents/flaky-test-doctor.md",
+      "source": "agents/flaky-test-doctor.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "accessibility-tester",
+      "description": "Review Android experiences for TalkBack, touch target, contrast, focus, and font scaling issues.",
+      "category": "quality",
+      "path": ".claude/agents/accessibility-tester.md",
+      "source": "agents/accessibility-tester.md",
+      "version": "0.1.0",
+      "permissions": "read-only"
+    },
+    {
+      "name": "macrobenchmark-agent",
+      "description": "Plan or implement Android Macrobenchmark and Baseline Profile coverage.",
+      "category": "quality",
+      "path": ".claude/agents/macrobenchmark-agent.md",
+      "source": "agents/macrobenchmark-agent.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "docs-writer",
+      "description": "Write accurate Android developer docs, KDoc, runbooks, and release notes from source facts.",
+      "category": "delivery",
+      "path": ".claude/agents/docs-writer.md",
+      "source": "agents/docs-writer.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "release-manager",
+      "description": "Prepare a reproducible Android release and staged rollout plan.",
+      "category": "delivery",
+      "path": ".claude/agents/release-manager.md",
+      "source": "agents/release-manager.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "crash-analyst",
+      "description": "Triage Android crash, ANR, and logcat evidence into testable root-cause hypotheses.",
+      "category": "delivery",
+      "path": ".claude/agents/crash-analyst.md",
+      "source": "agents/crash-analyst.md",
+      "version": "0.1.0",
+      "permissions": "read-only"
+    },
+    {
+      "name": "orchestrator",
+      "description": "Select and sequence Android agents for a ticket, preserving explicit human decision gates.",
+      "category": "delivery",
+      "path": ".claude/agents/orchestrator.md",
+      "source": "agents/orchestrator.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "workflow-coordinator",
+      "description": "Coordinate a complete Android idea-to-release workflow with auditable handoffs.",
+      "category": "delivery",
+      "path": ".claude/agents/workflow-coordinator.md",
+      "source": "agents/workflow-coordinator.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "realtime-operations-advisor",
+      "description": "Define observability and incident response for Android real-time and sync features.",
+      "category": "delivery",
+      "path": ".claude/agents/realtime-operations-advisor.md",
+      "source": "agents/realtime-operations-advisor.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "firebase-integration-advisor",
+      "description": "Plan Firebase Cloud Messaging and Crashlytics integration for Android safely.",
+      "category": "delivery",
+      "path": ".claude/agents/firebase-integration-advisor.md",
+      "source": "agents/firebase-integration-advisor.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    },
+    {
+      "name": "github-automation-advisor",
+      "description": "Design least-privilege GitHub Actions automation for Android validation and delivery.",
+      "category": "delivery",
+      "path": ".claude/agents/github-automation-advisor.md",
+      "source": "agents/github-automation-advisor.md",
+      "version": "0.1.0",
+      "permissions": "scoped-write"
+    }
+  ],
+  "skills": [
+    {
+      "name": "write-user-story",
+      "description": "Turn a product request into user stories with explicit outcomes, assumptions, and Android constraints.",
+      "path": ".claude/skills/write-user-story/SKILL.md",
+      "source": "skills/write-user-story/SKILL.md"
+    },
+    {
+      "name": "gherkin-from-requirements",
+      "description": "Convert acceptance criteria into concise Given/When/Then scenarios, including failure and recovery paths.",
+      "path": ".claude/skills/gherkin-from-requirements/SKILL.md",
+      "source": "skills/gherkin-from-requirements/SKILL.md"
+    },
+    {
+      "name": "figma-to-compose-handoff",
+      "description": "Produce a Compose-ready Figma handoff with tokens, components, window classes, accessibility, and live states.",
+      "path": ".claude/skills/figma-to-compose-handoff/SKILL.md",
+      "source": "skills/figma-to-compose-handoff/SKILL.md"
+    },
+    {
+      "name": "asyncapi-event-contract",
+      "description": "Define versioned async event schemas, delivery semantics, ordering, idempotency, and error behavior.",
+      "path": ".claude/skills/asyncapi-event-contract/SKILL.md",
+      "source": "skills/asyncapi-event-contract/SKILL.md"
+    },
+    {
+      "name": "realtime-failure-modes-android",
+      "description": "Enumerate lifecycle, network, auth, server, duplicate, ordering, background, and process-death failures.",
+      "path": ".claude/skills/realtime-failure-modes-android/SKILL.md",
+      "source": "skills/realtime-failure-modes-android/SKILL.md"
+    },
+    {
+      "name": "offline-first-sync-pattern",
+      "description": "Design Room as source of truth, sync queues, conflict resolution, and observable freshness.",
+      "path": ".claude/skills/offline-first-sync-pattern/SKILL.md",
+      "source": "skills/offline-first-sync-pattern/SKILL.md"
+    },
+    {
+      "name": "websocket-reconnect-pattern",
+      "description": "Specify bounded exponential backoff with jitter, heartbeat, auth refresh, cancellation, and network changes.",
+      "path": ".claude/skills/websocket-reconnect-pattern/SKILL.md",
+      "source": "skills/websocket-reconnect-pattern/SKILL.md"
+    },
+    {
+      "name": "fcm-handling-pattern",
+      "description": "Handle FCM payload validation, notification permission, deduplication, deep links, and push-triggered fetch.",
+      "path": ".claude/skills/fcm-handling-pattern/SKILL.md",
+      "source": "skills/fcm-handling-pattern/SKILL.md"
+    },
+    {
+      "name": "compose-state-patterns",
+      "description": "Model immutable UI state and lifecycle-aware Flow collection, including stale and partial data.",
+      "path": ".claude/skills/compose-state-patterns/SKILL.md",
+      "source": "skills/compose-state-patterns/SKILL.md"
+    },
+    {
+      "name": "coroutine-flow-pitfalls",
+      "description": "Review Flow sharing, cancellation, dispatcher use, buffering, exception handling, and scope ownership.",
+      "path": ".claude/skills/coroutine-flow-pitfalls/SKILL.md",
+      "source": "skills/coroutine-flow-pitfalls/SKILL.md"
+    },
+    {
+      "name": "pr-review-checklist",
+      "description": "Review behavior, security, concurrency, lifecycle, accessibility, tests, and migration risks.",
+      "path": ".claude/skills/pr-review-checklist/SKILL.md",
+      "source": "skills/pr-review-checklist/SKILL.md"
+    },
+    {
+      "name": "test-pyramid-android",
+      "description": "Choose unit, repository, contract, UI, device, and chaos tests by risk and feedback cost.",
+      "path": ".claude/skills/test-pyramid-android/SKILL.md",
+      "source": "skills/test-pyramid-android/SKILL.md"
+    },
+    {
+      "name": "play-release-checklist",
+      "description": "Prepare permissions, target SDK, disclosures, signing handoff, staged rollout, and rollback evidence.",
+      "path": ".claude/skills/play-release-checklist/SKILL.md",
+      "source": "skills/play-release-checklist/SKILL.md"
+    },
+    {
+      "name": "adr-writer",
+      "description": "Record one architecture decision with context, options, consequences, and reconsideration triggers.",
+      "path": ".claude/skills/adr-writer/SKILL.md",
+      "source": "skills/adr-writer/SKILL.md"
+    },
+    {
+      "name": "conventional-commits",
+      "description": "Write a concise conventional commit subject and body from a verified change summary.",
+      "path": ".claude/skills/conventional-commits/SKILL.md",
+      "source": "skills/conventional-commits/SKILL.md"
+    }
+  ],
+  "commands": [
+    {
+      "name": "spec",
+      "path": ".claude/commands/spec.md"
+    },
+    {
+      "name": "design",
+      "path": ".claude/commands/design.md"
+    },
+    {
+      "name": "build",
+      "path": ".claude/commands/build.md"
+    },
+    {
+      "name": "review",
+      "path": ".claude/commands/review.md"
+    },
+    {
+      "name": "test-plan",
+      "path": ".claude/commands/test-plan.md"
+    },
+    {
+      "name": "chaos",
+      "path": ".claude/commands/chaos.md"
+    },
+    {
+      "name": "ship",
+      "path": ".claude/commands/ship.md"
+    },
+    {
+      "name": "feature",
+      "path": ".claude/commands/feature.md"
+    }
+  ],
+  "bundles": {
+    "ui-bundle": [
+      "figma-to-compose",
+      "ux-states-auditor",
+      "compose-ui-builder",
+      "accessibility-tester"
+    ],
+    "realtime-bundle": [
+      "android-architect",
+      "api-designer",
+      "feature-implementer",
+      "realtime-connection-engineer",
+      "room-migration-agent",
+      "realtime-operations-advisor",
+      "firebase-integration-advisor"
+    ],
+    "qa-bundle": [
+      "test-strategist",
+      "test-author",
+      "code-reviewer",
+      "security-reviewer",
+      "performance-reviewer",
+      "flaky-test-doctor",
+      "accessibility-tester",
+      "macrobenchmark-agent"
+    ],
+    "release-bundle": [
+      "api-contract-guardian",
+      "play-policy-checker",
+      "docs-writer",
+      "release-manager",
+      "github-automation-advisor",
+      "crash-analyst"
+    ],
+    "all": [
+      "requirements-analyst",
+      "figma-to-compose",
+      "ux-states-auditor",
+      "android-architect",
+      "api-designer",
+      "api-contract-guardian",
+      "feature-implementer",
+      "compose-ui-builder",
+      "realtime-connection-engineer",
+      "room-migration-agent",
+      "gradle-build-doctor",
+      "code-reviewer",
+      "security-reviewer",
+      "performance-reviewer",
+      "play-policy-checker",
+      "test-strategist",
+      "test-author",
+      "flaky-test-doctor",
+      "accessibility-tester",
+      "macrobenchmark-agent",
+      "docs-writer",
+      "release-manager",
+      "crash-analyst",
+      "orchestrator",
+      "workflow-coordinator",
+      "realtime-operations-advisor",
+      "firebase-integration-advisor",
+      "github-automation-advisor"
+    ]
+  },
+  "templates": [
+    {
+      "path": "templates/requirements/PRD.md"
+    },
+    {
+      "path": "templates/requirements/user-story.md"
+    },
+    {
+      "path": "templates/requirements/nfr-checklist.md"
+    },
+    {
+      "path": "templates/design/figma-compose-handoff.md"
+    },
+    {
+      "path": "templates/api/asyncapi-events.md"
+    },
+    {
+      "path": "templates/api/error-contract.md"
+    },
+    {
+      "path": "templates/architecture/module-boundaries.md"
+    },
+    {
+      "path": "templates/architecture/ADR.md"
+    },
+    {
+      "path": "templates/architecture/state-model.md"
+    },
+    {
+      "path": "templates/testing/test-plan.md"
+    },
+    {
+      "path": "templates/testing/device-matrix.md"
+    },
+    {
+      "path": "templates/testing/bug-report.md"
+    },
+    {
+      "path": "templates/review/PR-checklist.md"
+    },
+    {
+      "path": "templates/review/MASVS-checklist.md"
+    },
+    {
+      "path": "templates/review/play-readiness.md"
+    }
+  ],
+  "workflows": [
+    {
+      "path": "workflows/idea-to-play.md"
+    },
+    {
+      "path": "workflows/realtime-feature.md"
+    }
+  ]
+}

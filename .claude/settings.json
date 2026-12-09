@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**/.env)", "Read(**/*.jks)", "Read(**/*.keystore)", "Read(**/google-services.json)",
+      "Write(**/generated/**)", "Write(**/*.jks)", "Write(**/*.keystore)", "Write(**/google-services.json)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {"matcher":"Write|Edit","hooks":[{"type":"command","command":"bash .claude/hooks/after-edit.sh"}]}
+    ],
+    "PreToolUse": [
+      {"matcher":"Write|Edit","hooks":[{"type":"command","command":"bash .claude/hooks/block-sensitive.sh"}]}
+    ]
+  }
+}
