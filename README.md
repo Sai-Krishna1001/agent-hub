@@ -57,6 +57,6 @@ The sample is intentionally a scaffold; see its README for setup and integration
 - The sample app is a minimal architecture scaffold and has not been verified against a locally installed Android SDK in this environment.
 - FCM, Crashlytics, Figma, GitHub, Jira/Linear, and Slack integrations require credentials and MCP configuration supplied by the adopting team.
 - Eval cases are starter fixtures; teams should add anonymized real tasks and score outputs in their own CI.
-- Docs deployment requires enabling GitHub Pages for the repository's `gh-pages` workflow.
+- Docs deployment uses GitHub Actions. In repository Settings → Pages, set the source to **GitHub Actions**.
 
 Contributions: see [`CONTRIBUTING.md`](CONTRIBUTING.md). License: MIT.
