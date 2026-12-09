@@ -46,7 +46,9 @@ cd examples/live-order-tracking
 gradle assembleDebug testDebugUnitTest
 ```
 
-The sample is intentionally a scaffold; see its README for setup and integration boundaries. No Firebase project or signing credentials are included.
+The live-order-tracking sample is intentionally a scaffold; see its README for setup and integration boundaries. No Firebase project or signing credentials are included.
+
+For a small playable Compose game, open `examples/star-sprint` in Android Studio or run `gradle assembleDebug` there with Java 17 and Android SDK 35 installed. See [the Star Sprint README](examples/star-sprint/README.md) for details.
 
 ## Distribution
 

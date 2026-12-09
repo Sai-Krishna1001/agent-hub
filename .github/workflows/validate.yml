@@ -40,3 +40,5 @@ jobs:
         with: {gradle-version: 8.9}
       - run: gradle assembleDebug testDebugUnitTest
         working-directory: examples/live-order-tracking
+      - run: gradle assembleDebug
+        working-directory: examples/star-sprint
